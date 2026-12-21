@@ -32,7 +32,7 @@ def schedule_tasks(scheduler: BackgroundScheduler):
     """
     scheduler.add_job(
         cache_prewarming_job,
-        trigger=CronTrigger(day='*', hour=2, minute=0),
+        trigger=CronTrigger(day='*', hour=2, minute=1),
         id="cache_prewarming_job",
         max_instances=1,
         replace_existing=True,
